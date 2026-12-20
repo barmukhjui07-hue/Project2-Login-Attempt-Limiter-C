@@ -23,7 +23,11 @@ Incorrect PIN. No attempts remaining.
 
 Account locked after 3 failed attempts.
 
+=== Login Attempt Limiter ===
+You have 3 attempts to enter the correct PIN.
 
+Attempt 1 of 3 - Enter 4-digit PIN: 2468
+Access granted. Welcome!
 
 
 ## How to Compile and Run
