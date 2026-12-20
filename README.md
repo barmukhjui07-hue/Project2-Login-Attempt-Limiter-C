@@ -8,6 +8,24 @@ A command-line C program that enforces a maximum number of login attempts before
 - **Input Buffer Guard:** Clears invalid non-numeric input so `scanf` does not loop endlessly.
 - **Lockout State:** Blocks further prompts and prints a lockout notice once attempts are exhausted.
 
+HOW OUTPUT WILL LOOK-
+  === Login Attempt Limiter ===
+You have 3 attempts to enter the correct PIN.
+
+Attempt 1 of 3 - Enter 4-digit PIN: 1111
+Incorrect PIN. 2 attempt(s) remaining.
+
+Attempt 2 of 3 - Enter 4-digit PIN: 9999
+Incorrect PIN. 1 attempt(s) remaining.
+
+Attempt 3 of 3 - Enter 4-digit PIN: 0000
+Incorrect PIN. No attempts remaining.
+
+Account locked after 3 failed attempts.
+
+
+
+
 ## How to Compile and Run
 1. **Compile:**
    ```bash
